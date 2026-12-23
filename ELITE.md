@@ -1,0 +1,132 @@
+# نظام النخبة - SAAD BOT
+
+## كيف يشتغل
+- الصلاحية الوحيدة: **النخبة** (ملف data/elite.json).
+- أول ما ينربط رقم في البوت يتضاف تلقائياً كنخبة **محمية** (ما ينشال بالأمر).
+- النخبة تستخدم كل الأوامر. غيرهم يستخدمون الأوامر المفتوحة فقط (تحت).
+- الأمر: `.نخبة` (قائمة) | `.نخبة اضافة @شخص` | `.نخبة ازالة @شخص`
+- لفتح أمر لغير النخبة: أضف اسم ملفه في OPEN_PLUGINS داخل src/core/elite.js، أو حط `handler.open = true` في البلغن.
+- شروط تقنية تبقى: group / private / botAdmin (مو صلاحيات).
+
+## الأوامر المفتوحة (46) - ما تحتاج نخبة
+- downloader/download-edit.js
+- downloader/edit.js
+- downloader/github.js
+- downloader/hzmh.js
+- downloader/npm.js
+- downloader/spotify.js
+- downloader/بينترست.js
+- games/quiz.js
+- games/sonk.js
+- games/xo.js
+- games/بيانو.js
+- games/تربيع.js
+- games/دوده-حاسبه-ستايل-SAAD.js
+- games/سونيك.js
+- games/سياره.js
+- games/شطرنج.js
+- games/كراش.js
+- games/ماريو.js
+- group/info.js
+- main/label.js
+- main/m.js
+- main/mu.js
+- main/poul.js
+- main/rh.js
+- main/ui.js
+- main/المطور.js
+- main/اوامر.js
+- main/تعريف-SAAD-HTML.js
+- sticker/saad-huqooq-sticker.js
+- sticker/saad-soundsticker-audio-file.js
+- sticker/س.js
+- tools/dev-conn-only.js
+- tools/saad-interactive-card.js
+- tools/saad-owner-details.js
+- tools/saad-question-flow.js
+- tools/saad-server-status-rich.js
+- tools/saad-server-status.js
+- tools/saadrich.js
+- tools/testai.js
+- tools/بلاغ.js
+- tools/تسجيل.js
+- tools/حاسبة-SAAD.js
+- tools/روابط.js
+- tools/لرابط.js
+- tools/لصوت.js
+- tools/لصوره.js
+
+## للنخبة فقط (73)
+- commands/cmd-del.js
+- commands/cmd-list.js
+- commands/cmd-lock.js
+- commands/cmd-run.js
+- commands/cmd-set.js
+- group/add.js
+- group/enable.js
+- group/group-acc.js
+- group/group-antitagsw.js
+- group/group-sider.js
+- group/group-غير.js
+- group/mnnn.js
+- group/mute.js
+- group/setwelcome.js
+- group/تعديل_الوصف.js
+- group/ثيم.js
+- group/رفع.js
+- group/سحب.js
+- group/شات.js
+- group/كتم.js
+- group/مخفي.js
+- main/channel.js
+- main/info-dashboard.js
+- main/speedtest.js
+- owner/$.js
+- owner/Viewcode.js
+- owner/_exec.js
+- owner/antibot.js
+- owner/call.js
+- owner/cmd.js
+- owner/dmsg.js
+- owner/eval.js
+- owner/eval2.js
+- owner/jadibot.js
+- owner/mode.js
+- owner/owner-dfp.js
+- owner/owner-exec.js
+- owner/owner-sfp.js
+- owner/owner-باتش.js
+- owner/owner-خش.js
+- owner/simulate.js
+- owner/story.js
+- owner/zarf.js
+- owner/بلوقن.js
+- owner/بوت.js
+- owner/تبنيد.js
+- owner/سراقه.js
+- owner/ضيف.js
+- owner/فيك.js
+- owner/نخبة.js
+- protection/_antibot.js
+- protection/_anticall.js
+- protection/_antifoto.js
+- protection/_antilink.js
+- protection/_antisubbots.js
+- protection/_autobio.js
+- protection/checkcd-lid-admin.js
+- protection/devicescan-warning.js
+- protection/instant-device-guard.js
+- protection/ستوري حذف.js
+- protection/مانع-جهات.js
+- tools/Check-numbers.js
+- tools/copy.js
+- tools/cse.js
+- tools/get.js
+- tools/massarnote.js
+- tools/protocol.js
+- tools/saad-question-group-selector.js
+- tools/tools-فضح.js
+- tools/روابط فحص.js
+- tools/سكرب.js
+- tools/نسخ.js
+- tools/يوزر.js
